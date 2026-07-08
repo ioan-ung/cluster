@@ -110,7 +110,7 @@ def clamp(value: float, lo: float, hi: float) -> float:
 
 def gauge_fraction(value: float, lo: float, hi: float) -> float:
     """Map ``value`` in ``[lo, hi]`` to a clamped 0.0-1.0 gauge fraction."""
-    if hi == lo:
+    if hi == lo
         return 0.0
     return clamp((value - lo) / (hi - lo), 0.0, 1.0)
 
